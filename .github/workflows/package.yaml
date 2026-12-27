@@ -12,7 +12,7 @@ jobs:
     steps:
     - id: 'step-0'
       name: 'Check out'
-      uses: 'actions/checkout@v4'
+      uses: 'actions/checkout@v7'
     - id: 'step-1'
       name: 'Execute script'
       run: 'rm ''.github/workflows/package.yaml'' && ''.github/workflows/package.main.kts'''
@@ -26,7 +26,7 @@ jobs:
     steps:
     - id: 'step-0'
       name: 'Checkout'
-      uses: 'actions/checkout@v6'
+      uses: 'actions/checkout@v7'
     - id: 'step-1'
       name: 'Install Java'
       uses: 'actions/setup-java@v5'
@@ -61,7 +61,7 @@ jobs:
     steps:
     - id: 'step-0'
       name: 'Checkout'
-      uses: 'actions/checkout@v6'
+      uses: 'actions/checkout@v7'
     - id: 'step-1'
       name: 'Install Java'
       uses: 'actions/setup-java@v5'
@@ -102,7 +102,7 @@ jobs:
     steps:
     - id: 'step-0'
       name: 'Checkout'
-      uses: 'actions/checkout@v6'
+      uses: 'actions/checkout@v7'
     - id: 'step-1'
       name: 'Install Java'
       uses: 'actions/setup-java@v5'
@@ -135,7 +135,7 @@ jobs:
     steps:
     - id: 'step-0'
       name: 'Checkout'
-      uses: 'actions/checkout@v6'
+      uses: 'actions/checkout@v7'
     - id: 'step-1'
       name: 'Install Java'
       uses: 'actions/setup-java@v5'
